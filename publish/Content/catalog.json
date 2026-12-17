@@ -1,50 +1,122 @@
 {
   "brand": "ThymeScape",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=thymescape",
+  "category": "Herbal blends",
+  "tagline": "A pinch of thyme",
+  "intro": "Bring zaatar to your tea cup, sprinkle herbal salt on roast potatoes or try a blend with seeds.",
+  "about": "ThymeScape makes zaatar teas, herbal salts and zaatar blends with nuts and seeds. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/tea-zaatar-bag-thymescape.jpeg",
+  "story": "/images/tea-herbal-bag-thymescape.jpeg",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Tea Zaatar Organic (Bag) \u2013 ThymeScape",
-      "url": "https://madebynaturelb.com/shop/tea-zaatar-bag-thymescape/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/07/Tea-Zaatar-Organic-Bag-ThymeScape-1-scaled.jpeg",
-      "price": "3.50",
-      "file": "tea-zaatar-bag-thymescape.jpeg"
+      "id": "tea-zaatar-organic-bag",
+      "name": "Tea Zaatar Organic (Bag)",
+      "collection": "Teas",
+      "audience": "Discover",
+      "family": "",
+      "description": "Tea Zaatar Organic (Bag), from ThymeScape. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 3.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/tea-zaatar-bag-thymescape.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/tea-zaatar-bag-thymescape/"
     },
     {
-      "title": "Tea Herbal (Bag) \u2013 ThymeScape",
-      "url": "https://madebynaturelb.com/shop/tea-herbal-bag-thymescape/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/07/Tea-Herbal-Bag-ThymeScape-2-scaled.jpeg",
-      "price": "3.50",
-      "file": "tea-herbal-bag-thymescape.jpeg"
+      "id": "tea-herbal-bag",
+      "name": "Tea Herbal (Bag)",
+      "collection": "Teas",
+      "audience": "Discover",
+      "family": "",
+      "description": "Tea Herbal (Bag), from ThymeScape. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 3.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/tea-herbal-bag-thymescape.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/tea-herbal-bag-thymescape/"
     },
     {
-      "title": "Salt Herbal (Bag) \u2013 ThymeScape",
-      "url": "https://madebynaturelb.com/shop/herbal-salt-bag-thymescape/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/07/Salt-Herbal-Bag-ThymeScape-2-scaled.jpeg",
-      "price": "4.00",
-      "file": "herbal-salt-bag-thymescape.jpeg"
+      "id": "salt-herbal-bag",
+      "name": "Salt Herbal (Bag)",
+      "collection": "Herbal salts",
+      "audience": "Discover",
+      "family": "",
+      "description": "Salt Herbal (Bag), from ThymeScape. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 4.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/herbal-salt-bag-thymescape.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/herbal-salt-bag-thymescape/"
     },
     {
-      "title": "Salt Thyme Zaatar (Bag) \u2013 ThymeScape",
-      "url": "https://madebynaturelb.com/shop/thyme-zaatar-salt-bag-thymescape/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/07/Salt-Thyme-Zaatar-Bag-ThymeScape-2-scaled.jpeg",
-      "price": "4.00",
-      "file": "thyme-zaatar-salt-bag-thymescape.jpeg"
+      "id": "salt-thyme-zaatar-bag",
+      "name": "Salt Thyme Zaatar (Bag)",
+      "collection": "Herbal salts",
+      "audience": "Discover",
+      "family": "",
+      "description": "Salt Thyme Zaatar (Bag), from ThymeScape. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 4.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/thyme-zaatar-salt-bag-thymescape.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/thyme-zaatar-salt-bag-thymescape/"
     },
     {
-      "title": "Thyme Zaatar NutriSeeds Blend (Bag) \u2013 ThymeScape",
-      "url": "https://madebynaturelb.com/shop/thyme-zaatar-seeds-blend-bag-thymescape/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/07/Thyme-Zaatar-NutriSeeds-Blend-Bag-ThymeScape-2-scaled.jpeg",
-      "price": "7.50",
-      "file": "thyme-zaatar-seeds-blend-bag-thymescape.jpeg"
+      "id": "thyme-zaatar-nutriseeds-blend-bag",
+      "name": "Thyme Zaatar NutriSeeds Blend (Bag)",
+      "collection": "Zaatar blends",
+      "audience": "Discover",
+      "family": "",
+      "description": "Thyme Zaatar NutriSeeds Blend (Bag), from ThymeScape. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 7.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/thyme-zaatar-seeds-blend-bag-thymescape.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/thyme-zaatar-seeds-blend-bag-thymescape/"
     },
     {
-      "title": "Thyme Zaatar Nuts Blend (Bag) \u2013 ThymeScape",
-      "url": "https://madebynaturelb.com/shop/thyme-zaatar-nuts-blend-bag-thymescape/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/07/Thyme-Zaatar-Nuts-Blend-Bag-ThymeScape-1-scaled.jpeg",
-      "price": "8.50",
-      "file": "thyme-zaatar-nuts-blend-bag-thymescape.jpeg"
+      "id": "thyme-zaatar-nuts-blend-bag",
+      "name": "Thyme Zaatar Nuts Blend (Bag)",
+      "collection": "Zaatar blends",
+      "audience": "Discover",
+      "family": "",
+      "description": "Thyme Zaatar Nuts Blend (Bag), from ThymeScape. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 8.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/thyme-zaatar-nuts-blend-bag-thymescape.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/thyme-zaatar-nuts-blend-bag-thymescape/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-17",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=thymescape"
+  "services": [],
+  "branches": []
 }

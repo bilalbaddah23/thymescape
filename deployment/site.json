@@ -2,6 +2,6 @@
   "name": "ThymeScape",
   "slug": "thymescape",
   "iisName": "ArtisanThymescape",
-  "domain": "thymescape.example.com",
+  "domain": "thymescape.duckdns.org",
   "previewPort": 6058
 }
